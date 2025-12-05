@@ -15,4 +15,8 @@ carfunc <- function(brightcolor){
 carfunc("blue")
 carfunc("red")
 carfunc("green")
+carfunc("yellow")
+carfunc("orange")
+carfunc("purple")
+carfunc("gold")
 ```
