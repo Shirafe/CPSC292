@@ -1,1 +1,3 @@
-This is a pracrtice script. 
+#This is a practice script. Here are some notes about what my next steps are for a research project I'm doing in a lab: 
+#I am going to be using the confoccal microscope to image some more ovary cells and use ImageJ to analyze the images
+#I am also going to redo the first stress and probe experiments that I did, but avoid some mistakes and also do a time course while putting the ovaries under stress for a longer amount of time 

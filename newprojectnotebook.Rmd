@@ -9,5 +9,10 @@ output: html_notebook
 This is my practice notebook 
 
 ```{r}
-plot(mtcars$mpg, mtcars$wt)
+carfunc <- function(brightcolor){ 
+  plot(mtcars$mpg, mtcars$wt, col = brightcolor)
+}
+carfunc("blue")
+carfunc("red")
+carfunc("green")
 ```
